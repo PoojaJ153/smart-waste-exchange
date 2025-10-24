@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Smart Waste Exchange</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <!-- Floating Background Boxes -->
+    <div class="floating-bg">
+        <div class="float-box"></div>
+        <div class="float-box"></div>
+        <div class="float-box"></div>
+        <div class="float-box"></div>
+        <div class="float-box"></div>
+    </div>
+
+    <!-- 3-dot Menu Button -->
+    <div class="menu-container">
+        <button class="menu-btn" onclick="toggleMenu()">⋮</button>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar" id="sidebar">
+        <ul>
+            <li onclick="goToProfile()">👤 Profile</li>
+            <li onclick="goToDashboard()">🏠 Dashboard</li>
+            <li onclick="viewCategories()">📂 Categories</li>
+            <li onclick="viewRewards()">🎁 Rewards</li>
+            <li onclick="viewAvailableItems()">📦 Available Items</li>
+            <li onclick="viewRequests()">📩 Exchange Requests</li>
+            <li onclick="viewHistory()">📜 Transaction History</li>
+            <li onclick="viewSettings()">⚙ Settings</li>
+            <li onclick="logout()">🚪 Logout</li>
+        </ul>
+    </div>
+
+    <!-- Main Dashboard Content -->
+    <div class="dashboard-container">
+        <h2>Welcome to Smart Waste Exchange</h2>
+        <p id="welcome-message"></p>
+
+        <div class="dashboard-grid">
+            <div class="card" onclick="viewCategories()">
+                <h3>♻ Waste Categories</h3>
+                <p>Explore different types of waste to recycle or exchange responsibly.</p>
+            </div>
+            <div class="card" onclick="viewRewards()">
+                <h3>🎁 Rewards</h3>
+                <p>Earn eco points and redeem them for sustainable goodies.</p>
+            </div>
+            <div class="card" onclick="viewAvailableItems()">
+                <h3>📦 Available Items</h3>
+                <p>Check reusable materials listed by others for exchange.</p>
+            </div>
+            <div class="card" onclick="viewRequests()">
+                <h3>📩 Exchange Requests</h3>
+                <p>Manage your ongoing or past exchange requests easily.</p>
+            </div>
+        </div>
+
+        <!-- New Initiatives Section -->
+        <section class="initiative-section">
+            <h2>🌍 New Initiatives</h2>
+            <div class="initiative-cards">
+                <div class="initiative-card">
+                    <h3>Green Drive 2025</h3>
+                    <p>Join our campus-level recycling competition and make an impact!</p>
+                    <button onclick="alert('Coming Soon!')">Know More</button>
+                </div>
+                <div class="initiative-card">
+                    <h3>Plastic-Free Week</h3>
+                    <p>Reduce single-use plastic — earn reward points for every effort!</p>
+                    <button onclick="alert('Event details will be announced soon!')">Learn More</button>
+                </div>
+                <div class="initiative-card">
+                    <h3>Waste to Art Challenge</h3>
+                    <p>Create something beautiful out of waste and inspire change.</p>
+                    <button onclick="alert('Submissions open next month!')">Participate</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Category Modal -->
+    <div id="categoryModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeCategory()">&times;</span>
+            <h2>Smart Waste Categories</h2>
+            <ul>
+                <li>🔌 Electronic Waste (E-Waste)</li>
+                <li>🏠 Household Items & Appliances</li>
+                <li>🛍 Plastic Waste</li>
+                <li>⚙ Metal Waste</li>
+                <li>👕 Textile Waste</li>
+                <li>📄 Paper Waste</li>
+                <li>🍏 Food Waste</li>
+                <li>🥛 Glass Waste</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
